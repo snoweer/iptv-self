@@ -1,903 +1,259 @@
-测速日志 2026-11-30 07:34:55
-[2026-11-30 07:35:00] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.242:8000
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.242:8000 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48369f30>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:00] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.158:8000
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.158:8000 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e482e7b10>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:00] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.241:8000
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.241:8000 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e482006e0>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:00] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.159:8000
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.159:8000 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e482e7110>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:00] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.116:8000
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.116:8000 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e4836a650>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:00] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.117:8000
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.117:8000 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48150a70>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:00] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.115:8000
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.115:8000 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48377e30>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:00] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.235:8000
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.235:8000 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48377d10>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:00] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.243:8000
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.243:8000 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48150dd0>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:00] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.189:8000
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.189:8000 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48150cb0>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:03] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.60:8084
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.60:8084 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48150830>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:03] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.129:8008
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.129:8008 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48377530>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:03] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.173:8001
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.173:8001 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48151a30>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:03] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.172:8001
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.172:8001 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48151490>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:03] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.105:8092
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.105:8092 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48150ef0>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:03] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.174:8001
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.174:8001 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48151eb0>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:03] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.130:8004
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.130:8004 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48151c70>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:03] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.61:8104
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.61:8104 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48151370>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:03] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.175:8001
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.175:8001 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48151010>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:03] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.62:8112
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.62:8112 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48152570>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:06] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.64:8124
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.64:8124 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48151910>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:06] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.124:8128
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.124:8128 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48151fd0>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:06] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.63:8116
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.63:8116 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48377e30>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:06] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.153:8136
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.153:8136 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48152330>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:06] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.65:8132
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.65:8132 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48151250>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:06] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.152:8120
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.152:8120 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48151b50>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:06] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.184:8001
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.184:8001 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48150950>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:06] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.151:8144
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.151:8144 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48152450>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:06] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.132:8012
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.132:8012 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e481528d0>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:06] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.136:8032
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.136:8032 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48150050>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:09] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.137:8036
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.137:8036 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48377bf0>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:09] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.135:8028
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.135:8028 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48150dd0>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:09] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.134:8020
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.134:8020 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e481520f0>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:09] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.142:8048
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.142:8048 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48150a70>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:09] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.211:8064
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.211:8064 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e481532f0>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:09] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.141:1234
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.141:1234 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48377e30>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:09] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.122:8160
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.122:8160 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e484972f0>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:09] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.209:8052
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.209:8052 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e481517f0>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:09] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.148:8072
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.148:8072 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48151130>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:09] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.210:8056
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.210:8056 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48152b10>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:12] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.138:8044
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.138:8044 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e481531d0>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:12] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.240:8172
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.240:8172 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48152c30>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:12] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.156:8148
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.156:8148 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48153410>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:12] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.149:8076
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.149:8076 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48151910>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:12] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.123:8164
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.123:8164 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48153650>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:12] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.133:8016
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.133:8016 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48151250>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:12] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.45:8304
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.45:8304 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48377d10>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:12] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.26:8108
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.26:8108 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48151eb0>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:12] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.29:8288
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.29:8288 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48151b50>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:12] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.46:8124
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.46:8124 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48151fd0>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:15] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.48:8160
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.48:8160 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48150710>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:15] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.42:8172
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.42:8172 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48150cb0>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:15] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.39:8300
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.39:8300 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48377bf0>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:15] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.27:8128
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.27:8128 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e481503b0>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:15] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.49:8188
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.49:8188 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48152210>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:15] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.47:8164
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.47:8164 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48151490>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:15] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.44:8184
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.44:8184 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48153530>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:15] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.41:8140
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.41:8140 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48151130>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:15] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.43:8176
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.43:8176 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48151c70>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:15] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.155:4120
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.155:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48153890>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:19] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.249:8001
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.249:8001 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48152e70>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:19] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.143:4120
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.143:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48153ad0>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:19] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.144:4120
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.144:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48152690>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:19] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.236:2000
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.236:2000 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48153770>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:19] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.250:8001
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.250:8001 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48151a30>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:19] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.95:8001
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.95:8001 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48150ef0>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:19] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.238:8001
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.238:8001 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e483771d0>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:19] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.100:8001
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.100:8001 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48151370>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:19] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.102:8001
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.102:8001 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e484972f0>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:19] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.213:4220
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.213:4220 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48152570>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:22] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.214:4220
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.214:4220 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48152f90>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:22] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.217:4220
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.217:4220 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48150dd0>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:22] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.215:4220
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.215:4220 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48150050>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:22] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.216:4220
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.216:4220 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48151d90>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:22] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.219:4220
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.219:4220 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48153d10>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:22] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.220:4220
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.220:4220 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48151010>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:22] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.218:4220
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.218:4220 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48152450>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:22] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.57:8152
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.57:8152 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48151eb0>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:22] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.54:4120
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.54:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48153530>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:22] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.56:4120
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.56:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48151490>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:25] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.188:8001
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.188:8001 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e481529f0>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:25] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.221:8001
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.221:8001 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e484972f0>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:25] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.96:8001
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.96:8001 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48150a70>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:25] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.163:8001
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.163:8001 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e481503b0>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:25] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.187:8001
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.187:8001 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e481515b0>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:25] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.154:8001
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.154:8001 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e481532f0>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:25] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.58:8156
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.58:8156 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48152210>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:25] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.164:8001
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.164:8001 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48151250>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:25] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.94:4120
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.94:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48151370>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:25] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.165:8001
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.165:8001 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48153410>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:28] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.92:4120
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.92:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48377d10>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:28] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.91:4120
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.91:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48153770>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:28] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.93:4120
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.93:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48150050>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:28] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.195:9024
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.195:9024 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48150dd0>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:28] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.74:4120
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.74:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e481530b0>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:28] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.194:9020
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.194:9020 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48152570>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:28] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.68:4120
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.68:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48152330>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:28] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.67:4120
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.67:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48152b10>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:28] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.90:4120
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.90:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e484972f0>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:28] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.196:9012
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.196:9012 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48150ef0>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:31] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.69:4120
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.69:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48150cb0>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:31] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.199:9000
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.199:9000 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48152690>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:31] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.80:4120
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.80:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48153890>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:31] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.51:9252
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.51:9252 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e481528d0>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:31] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.71:4120
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.71:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48151c70>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:31] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.147:9268
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.147:9268 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48152e70>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:31] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.85:4120
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.85:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48153650>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:31] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.76:4120
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.76:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48151250>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:31] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.75:4120
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.75:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e481520f0>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:31] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.77:4120
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.77:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48152210>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:34] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.81:4120
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.81:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e481515b0>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:34] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.83:4120
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.83:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e481532f0>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:34] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.52:4120
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.52:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e481503b0>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:34] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.79:4120
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.79:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e481528d0>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:34] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.78:4120
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.78:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e484972f0>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:34] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.193:8012
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.193:8012 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e481531d0>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:34] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.87:4120
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.87:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48151eb0>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:34] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.86:4120
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.86:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48377bf0>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:34] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.73:4120
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.73:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48150ef0>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:34] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.72:4120
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.72:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48153530>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:37] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.89:4120
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.89:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e481529f0>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:37] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.82:4120
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.82:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e481530b0>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:37] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.126:8001
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.126:8001 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48151130>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:37] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.70:4120
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.70:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48152690>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:37] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.84:4120
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.84:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48377d10>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:37] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.125:8001
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.125:8001 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48150a70>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:37] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.127:8001
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.127:8001 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48153d10>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:37] ❌ 测速失败: http://114.254.35.242:8888/rtp/239.3.1.128:8001
-   错误: HTTPConnectionPool(host='114.254.35.242', port=8888): Max retries exceeded with url: /rtp/239.3.1.128:8001 (Caused by ConnectTimeoutError(<HTTPConnection(host='114.254.35.242', port=8888) at 0x728e48153e30>, 'Connection to 114.254.35.242 timed out. (connect timeout=3.05)')) | 域名: 114.254.35.242
-[2026-11-30 07:35:46] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.78:8000
-   速度: 87.11KB/s | 数据量: 1024.0KB | 总耗时: 12.17s
-[2026-11-30 07:36:00] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.23:8000
-   速度: 78.75KB/s | 数据量: 2048.0KB | 总耗时: 26.41s
-[2026-11-30 07:36:05] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.151:8000
-   速度: 37.28KB/s | 数据量: 1024.0KB | 总耗时: 27.88s
-[2026-11-30 07:36:05] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.24:8000
-   速度: 37.15KB/s | 数据量: 1024.0KB | 总耗时: 27.97s
-[2026-11-30 07:36:06] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.25:8000
-   速度: 35.91KB/s | 数据量: 1024.0KB | 总耗时: 28.92s
-[2026-11-30 07:36:07] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.114:8000
-   速度: 33.96KB/s | 数据量: 1024.0KB | 总耗时: 30.55s
-[2026-11-30 07:36:07] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.22:8000
-   速度: 33.95KB/s | 数据量: 1024.0KB | 总耗时: 30.57s
-[2026-11-30 07:36:08] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.104:8000
-   速度: 47.81KB/s | 数据量: 1024.0KB | 总耗时: 21.82s
-[2026-11-30 07:36:10] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.59:8000
-   速度: 31.07KB/s | 数据量: 1024.0KB | 总耗时: 33.35s
-[2026-11-30 07:36:14] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.160:8000
-   速度: 27.75KB/s | 数据量: 1024.0KB | 总耗时: 37.30s
-[2026-11-30 07:36:25] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.159:8000
-   速度: 21.57KB/s | 数据量: 1024.0KB | 总耗时: 47.89s
-[2026-11-30 07:36:25] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.251:8000
-   速度: 52.15KB/s | 数据量: 1024.0KB | 总耗时: 20.05s
-[2026-11-30 07:36:26] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.249:8000
-   速度: 40.33KB/s | 数据量: 1024.0KB | 总耗时: 25.81s
-[2026-11-30 07:36:32] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.243:8000
-   速度: 43.00KB/s | 数据量: 1024.0KB | 总耗时: 24.22s
-[2026-11-30 07:36:33] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.247:8000
-   速度: 41.73KB/s | 数据量: 1024.0KB | 总耗时: 24.95s
-[2026-11-30 07:36:34] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.250:8000
-   速度: 35.40KB/s | 数据量: 1024.0KB | 总耗时: 29.34s
-[2026-11-30 07:36:35] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.252:8000
-   速度: 35.48KB/s | 数据量: 1024.0KB | 总耗时: 29.28s
-[2026-11-30 07:36:41] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.242:8000
-   速度: 33.63KB/s | 数据量: 1024.0KB | 总耗时: 30.85s
-[2026-11-30 07:36:42] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.244:8000
-   速度: 30.33KB/s | 数据量: 1024.0KB | 总耗时: 34.18s
-[2026-11-30 07:36:46] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.248:8000
-   速度: 32.16KB/s | 数据量: 1024.0KB | 总耗时: 32.25s
-[2026-11-30 07:36:52] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.245:8000
-   速度: 38.98KB/s | 数据量: 1024.0KB | 总耗时: 26.67s
-[2026-11-30 07:36:52] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.77:8000
-   速度: 50.21KB/s | 数据量: 1024.0KB | 总耗时: 20.81s
-[2026-11-30 07:36:54] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.232:8000
-   速度: 50.08KB/s | 数据量: 1024.0KB | 总耗时: 20.86s
-[2026-11-30 07:36:54] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.67:8000
-   速度: 35.88KB/s | 数据量: 1024.0KB | 总耗时: 28.94s
-[2026-11-30 07:37:04] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.191:8000
-   速度: 34.67KB/s | 数据量: 1024.0KB | 总耗时: 29.94s
-[2026-11-30 07:37:04] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.246:8000
-   速度: 26.93KB/s | 数据量: 1024.0KB | 总耗时: 38.43s
-[2026-11-30 07:37:06] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.186:8000
-   速度: 41.18KB/s | 数据量: 1024.0KB | 总耗时: 25.28s
-[2026-11-30 07:37:09] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.111:8000
-   速度: 30.28KB/s | 数据量: 1024.0KB | 总耗时: 34.24s
-[2026-11-30 07:37:15] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.187:8000
-   速度: 30.59KB/s | 数据量: 1024.0KB | 总耗时: 33.88s
-[2026-11-30 07:37:17] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.193:8000
-   速度: 42.64KB/s | 数据量: 1024.0KB | 总耗时: 24.43s
-[2026-11-30 07:37:18] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.235:8000
-   速度: 248.18KB/s | 数据量: 2048.0KB | 总耗时: 8.66s
-[2026-11-30 07:37:19] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.194:8000
-   速度: 41.83KB/s | 数据量: 1024.0KB | 总耗时: 24.89s
-[2026-11-30 07:37:19] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.192:8000
-   速度: 31.38KB/s | 数据量: 1024.0KB | 总耗时: 33.03s
-[2026-11-30 07:37:20] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.233:8000
-   速度: 39.51KB/s | 数据量: 1024.0KB | 总耗时: 26.33s
-[2026-11-30 07:37:20] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.80:8000
-   速度: 36.39KB/s | 数据量: 1024.0KB | 总耗时: 28.55s
-[2026-11-30 07:37:33] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.234:8000
-   速度: 36.52KB/s | 数据量: 1024.0KB | 总耗时: 28.44s
-[2026-11-30 07:37:33] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.79:8000
-   速度: 35.77KB/s | 数据量: 1024.0KB | 总耗时: 29.04s
-[2026-11-30 07:37:40] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.236:8000
-   速度: 45.29KB/s | 数据量: 1024.0KB | 总耗时: 23.03s
-[2026-11-30 07:37:41] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.153:8000
-   速度: 48.31KB/s | 数据量: 1024.0KB | 总耗时: 21.61s
-[2026-11-30 07:37:41] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.169:8000
-   速度: 29.74KB/s | 数据量: 1024.0KB | 总耗时: 34.83s
-[2026-11-30 07:37:45] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.168:8000
-   速度: 39.20KB/s | 数据量: 1024.0KB | 总耗时: 26.53s
-[2026-11-30 07:37:45] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.175:8000
-   速度: 34.89KB/s | 数据量: 1024.0KB | 总耗时: 29.76s
-[2026-11-30 07:37:48] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.154:8000
-   速度: 36.74KB/s | 数据量: 1024.0KB | 总耗时: 28.28s
-[2026-11-30 07:37:51] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.170:8000
-   速度: 30.96KB/s | 数据量: 1024.0KB | 总耗时: 33.48s
-[2026-11-30 07:38:00] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.87:8000
-   速度: 56.58KB/s | 数据量: 1024.0KB | 总耗时: 18.49s
-[2026-11-30 07:38:00] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.83:8000
-   速度: 38.34KB/s | 数据量: 1024.0KB | 总耗时: 27.12s
-[2026-11-30 07:38:01] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.152:8000
-   速度: 25.42KB/s | 数据量: 1024.0KB | 总耗时: 40.70s
-[2026-11-30 07:38:05] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.82:8000
-   速度: 32.58KB/s | 数据量: 1024.0KB | 总耗时: 31.84s
-[2026-11-30 07:38:08] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.84:8000
-   速度: 38.51KB/s | 数据量: 1024.0KB | 总耗时: 26.99s
-[2026-11-30 07:38:10] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.88:8000
-   速度: 34.66KB/s | 数据量: 1024.0KB | 总耗时: 29.94s
-[2026-11-30 07:38:14] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.74:8000
-   速度: 46.50KB/s | 数据量: 1024.0KB | 总耗时: 22.44s
-[2026-11-30 07:38:15] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.105:8000
-   速度: 39.03KB/s | 数据量: 1024.0KB | 总耗时: 26.64s
-[2026-11-30 07:38:17] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.85:8000
-   速度: 32.77KB/s | 数据量: 1024.0KB | 总耗时: 31.66s
-[2026-11-30 07:38:21] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.197:8000
-   速度: 50.16KB/s | 数据量: 1024.0KB | 总耗时: 20.81s
-[2026-11-30 07:38:25] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.113:8000
-   速度: 42.41KB/s | 数据量: 1024.0KB | 总耗时: 24.54s
-[2026-11-30 07:38:28] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.86:8000
-   速度: 23.99KB/s | 数据量: 1024.0KB | 总耗时: 43.10s
-[2026-11-30 07:38:35] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.93:8000
-   速度: 48.62KB/s | 数据量: 1024.0KB | 总耗时: 21.47s
-[2026-11-30 07:38:37] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.90:8000
-   速度: 27.84KB/s | 数据量: 1024.0KB | 总耗时: 37.19s
-[2026-11-30 07:38:37] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.179:8000
-   速度: 31.83KB/s | 数据量: 1024.0KB | 总耗时: 32.58s
-[2026-11-30 07:38:40] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.112:8000
-   速度: 32.31KB/s | 数据量: 1024.0KB | 总耗时: 32.10s
-[2026-11-30 07:38:45] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.196:8000
-   速度: 52.75KB/s | 数据量: 1024.0KB | 总耗时: 19.84s
-[2026-11-30 07:38:45] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.47:8000
-   速度: 36.54KB/s | 数据量: 1024.0KB | 总耗时: 28.42s
-[2026-11-30 07:38:47] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.190:8000
-   速度: 27.70KB/s | 数据量: 1024.0KB | 总耗时: 37.36s
-[2026-11-30 07:38:49] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.92:8000
-   速度: 51.08KB/s | 数据量: 1024.0KB | 总耗时: 20.47s
-[2026-11-30 07:38:50] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.173:8000
-   速度: 29.52KB/s | 数据量: 1024.0KB | 总耗时: 35.09s
-[2026-11-30 07:38:54] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.38:8000
-   速度: 31.09KB/s | 数据量: 1024.0KB | 总耗时: 33.34s
-[2026-11-30 07:38:58] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.195:8000
-   速度: 46.52KB/s | 数据量: 1024.0KB | 总耗时: 22.41s
-[2026-11-30 07:39:03] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.180:8000
-   速度: 40.21KB/s | 数据量: 1024.0KB | 总耗时: 25.88s
-[2026-11-30 07:39:12] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.91:8000
-   速度: 29.43KB/s | 数据量: 1024.0KB | 总耗时: 35.21s
-[2026-11-30 07:39:15] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.98:8000
-   速度: 34.60KB/s | 数据量: 1024.0KB | 总耗时: 30.01s
-[2026-11-30 07:39:15] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.99:8000
-   速度: 40.72KB/s | 数据量: 1024.0KB | 总耗时: 25.55s
-[2026-11-30 07:39:16] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.96:8000
-   速度: 36.35KB/s | 数据量: 1024.0KB | 总耗时: 28.59s
-[2026-11-30 07:39:17] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.95:8000
-   速度: 36.65KB/s | 数据量: 1024.0KB | 总耗时: 28.35s
-[2026-11-30 07:39:18] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.89:8000
-   速度: 27.43KB/s | 数据量: 1024.0KB | 总耗时: 37.73s
-[2026-11-30 07:39:18] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.103:8000
-   速度: 69.24KB/s | 数据量: 1024.0KB | 总耗时: 15.21s
-[2026-11-30 07:39:23] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.94:8000
-   速度: 36.84KB/s | 数据量: 1024.0KB | 总耗时: 28.21s
-[2026-11-30 07:39:25] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.115:8000
-   速度: 26.10KB/s | 数据量: 1024.0KB | 总耗时: 39.63s
-[2026-11-30 07:39:25] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.101:8000
-   速度: 37.49KB/s | 数据量: 1024.0KB | 总耗时: 27.71s
-[2026-11-30 07:39:39] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.143:8000
-   速度: 43.87KB/s | 数据量: 1024.0KB | 总耗时: 23.75s
-[2026-11-30 07:39:41] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.117:8000
-   速度: 35.62KB/s | 数据量: 1024.0KB | 总耗时: 29.15s
-[2026-11-30 07:39:42] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.140:8000
-   速度: 44.73KB/s | 数据量: 1024.0KB | 总耗时: 23.30s
-[2026-11-30 07:39:43] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.66:8000
-   速度: 37.99KB/s | 数据量: 1024.0KB | 总耗时: 27.36s
-[2026-11-30 07:39:46] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.110:8000
-   速度: 43.99KB/s | 数据量: 1024.0KB | 总耗时: 23.69s
-[2026-11-30 07:39:46] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.116:8000
-   速度: 48.40KB/s | 数据量: 1024.0KB | 总耗时: 21.57s
-[2026-11-30 07:39:50] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.139:8000
-   速度: 31.88KB/s | 数据量: 1024.0KB | 总耗时: 32.53s
-[2026-11-30 07:39:52] ❌ 测速失败: http://39.77.162.43:4002/rtp/239.253.254.100:8000
-   错误: HTTPConnectionPool(host='39.77.162.43', port=4002): Read timed out. | 域名: 39.77.162.43
-[2026-11-30 07:39:54] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.141:8000
-   速度: 28.91KB/s | 数据量: 1024.0KB | 总耗时: 35.83s
-[2026-11-30 07:39:55] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.144:8000
-   速度: 26.25KB/s | 数据量: 1024.0KB | 总耗时: 39.40s
-[2026-11-30 07:39:55] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.189:8000
-   速度: 34.96KB/s | 数据量: 1024.0KB | 总耗时: 29.71s
-[2026-11-30 07:39:59] ❌ 测速失败: http://39.77.162.43:4002/rtp/239.253.254.253:8000
-   错误: HTTPConnectionPool(host='39.77.162.43', port=4002): Read timed out. | 域名: 39.77.162.43
-[2026-11-30 07:40:01] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.78:8000
-   速度: 964.85KB/s | 数据量: 5120.0KB | 总耗时: 5.70s
-[2026-11-30 07:40:01] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.23:8000
-   速度: 966.40KB/s | 数据量: 5120.0KB | 总耗时: 5.71s
-[2026-11-30 07:40:02] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.183:8000
-   速度: 52.63KB/s | 数据量: 1024.0KB | 总耗时: 19.86s
-[2026-11-30 07:40:04] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.185:8000
-   速度: 60.04KB/s | 数据量: 1024.0KB | 总耗时: 17.46s
-[2026-11-30 07:40:04] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.184:8000
-   速度: 50.29KB/s | 数据量: 1024.0KB | 总耗时: 20.77s
-[2026-11-30 07:40:05] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.182:8000
-   速度: 44.39KB/s | 数据量: 1024.0KB | 总耗时: 23.47s
-[2026-11-30 07:40:05] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.159:8000
-   速度: 950.29KB/s | 数据量: 5120.0KB | 总耗时: 5.80s
-[2026-11-30 07:40:05] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.188:8000
-   速度: 39.35KB/s | 数据量: 1024.0KB | 总耗时: 26.43s
-[2026-11-30 07:40:07] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.114:8000
-   速度: 837.10KB/s | 数据量: 5120.0KB | 总耗时: 6.52s
-[2026-11-30 07:40:07] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.25:8000
-   速度: 749.30KB/s | 数据量: 4096.0KB | 总耗时: 5.89s
-[2026-11-30 07:40:08] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.24:8000
-   速度: 764.77KB/s | 数据量: 5120.0KB | 总耗时: 7.10s
-[2026-11-30 07:40:08] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.177:8000
-   速度: 55.73KB/s | 数据量: 1024.0KB | 总耗时: 18.77s
-[2026-11-30 07:40:08] ✅ 测速成功: http://39.77.162.43:4002/rtp/239.253.254.142:8000
-   速度: 62.82KB/s | 数据量: 1024.0KB | 总耗时: 16.71s
-[2026-11-30 07:40:10] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.151:8000
-   速度: 503.54KB/s | 数据量: 3072.0KB | 总耗时: 6.51s
-[2026-11-30 07:40:11] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.160:8000
-   速度: 309.92KB/s | 数据量: 2048.0KB | 总耗时: 7.01s
-[2026-11-30 07:40:13] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.249:8000
-   速度: 392.43KB/s | 数据量: 2048.0KB | 总耗时: 5.63s
-[2026-11-30 07:40:14] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.251:8000
-   速度: 185.87KB/s | 数据量: 1024.0KB | 总耗时: 5.92s
-[2026-11-30 07:40:14] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.104:8000
-   速度: 548.14KB/s | 数据量: 4096.0KB | 总耗时: 8.91s
-[2026-11-30 07:40:16] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.244:8000
-   速度: 136.64KB/s | 数据量: 1024.0KB | 总耗时: 7.90s
-[2026-11-30 07:40:17] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.243:8000
-   速度: 682.98KB/s | 数据量: 4096.0KB | 总耗时: 6.41s
-[2026-11-30 07:40:18] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.59:8000
-   速度: 81.60KB/s | 数据量: 1024.0KB | 总耗时: 12.96s
-[2026-11-30 07:40:19] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.247:8000
-   速度: 285.68KB/s | 数据量: 2048.0KB | 总耗时: 7.57s
-[2026-11-30 07:40:19] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.250:8000
-   速度: 271.72KB/s | 数据量: 3072.0KB | 总耗时: 11.71s
-[2026-11-30 07:40:19] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.242:8000
-   速度: 694.59KB/s | 数据量: 4096.0KB | 总耗时: 6.30s
-[2026-11-30 07:40:20] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.22:8000
-   速度: 70.71KB/s | 数据量: 1024.0KB | 总耗时: 14.89s
-[2026-11-30 07:40:20] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.248:8000
-   速度: 640.53KB/s | 数据量: 4096.0KB | 总耗时: 6.79s
-[2026-11-30 07:40:22] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.252:8000
-   速度: 75.47KB/s | 数据量: 1024.0KB | 总耗时: 13.98s
-[2026-11-30 07:40:23] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.245:8000
-   速度: 537.11KB/s | 数据量: 3072.0KB | 总耗时: 6.13s
-[2026-11-30 07:40:24] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.246:8000
-   速度: 461.14KB/s | 数据量: 3072.0KB | 总耗时: 7.06s
-[2026-11-30 07:40:26] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.186:8000
-   速度: 172.82KB/s | 数据量: 1024.0KB | 总耗时: 6.34s
-[2026-11-30 07:40:26] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.111:8000
-   速度: 322.81KB/s | 数据量: 2048.0KB | 总耗时: 6.75s
-[2026-11-30 07:40:26] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.187:8000
-   速度: 572.42KB/s | 数据量: 3072.0KB | 总耗时: 5.77s
-[2026-11-30 07:40:27] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.232:8000
-   速度: 380.91KB/s | 数据量: 3072.0KB | 总耗时: 8.47s
-[2026-11-30 07:40:28] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.77:8000
-   速度: 106.22KB/s | 数据量: 1024.0KB | 总耗时: 10.04s
-[2026-11-30 07:40:30] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.191:8000
-   速度: 102.54KB/s | 数据量: 1024.0KB | 总耗时: 10.38s
-[2026-11-30 07:40:30] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.193:8000
-   速度: 731.03KB/s | 数据量: 4096.0KB | 总耗时: 6.01s
-[2026-11-30 07:40:32] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.233:8000
-   速度: 533.92KB/s | 数据量: 3072.0KB | 总耗时: 6.16s
-[2026-11-30 07:40:32] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.192:8000
-   速度: 220.66KB/s | 数据量: 2048.0KB | 总耗时: 9.70s
-[2026-11-30 07:40:32] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.80:8000
-   速度: 328.81KB/s | 数据量: 3072.0KB | 总耗时: 9.75s
-[2026-11-30 07:40:33] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.67:8000
-   速度: 114.01KB/s | 数据量: 2048.0KB | 总耗时: 18.38s
-[2026-11-30 07:40:34] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.234:8000
-   速度: 160.07KB/s | 数据量: 1024.0KB | 总耗时: 6.80s
-[2026-11-30 07:40:35] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.175:8000
-   速度: 400.09KB/s | 数据量: 2048.0KB | 总耗时: 5.53s
-[2026-11-30 07:40:36] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.169:8000
-   速度: 484.60KB/s | 数据量: 3072.0KB | 总耗时: 7.77s
-[2026-11-30 07:40:37] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.194:8000
-   速度: 306.79KB/s | 数据量: 3072.0KB | 总耗时: 10.41s
-[2026-11-30 07:40:37] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.79:8000
-   速度: 195.80KB/s | 数据量: 2048.0KB | 总耗时: 10.86s
-[2026-11-30 07:40:38] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.235:8000
-   速度: 389.59KB/s | 数据量: 3072.0KB | 总耗时: 8.27s
-[2026-11-30 07:40:38] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.236:8000
-   速度: 560.75KB/s | 数据量: 3072.0KB | 总耗时: 5.88s
-[2026-11-30 07:40:40] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.154:8000
-   速度: 493.53KB/s | 数据量: 3072.0KB | 总耗时: 6.63s
-[2026-11-30 07:40:41] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.168:8000
-   速度: 237.05KB/s | 数据量: 2048.0KB | 总耗时: 9.05s
-[2026-11-30 07:40:42] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.170:8000
-   速度: 216.88KB/s | 数据量: 2048.0KB | 总耗时: 9.85s
-[2026-11-30 07:40:42] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.153:8000
-   速度: 111.45KB/s | 数据量: 1024.0KB | 总耗时: 9.60s
-[2026-11-30 07:40:43] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.152:8000
-   速度: 442.04KB/s | 数据量: 3072.0KB | 总耗时: 7.35s
-[2026-11-30 07:40:44] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.87:8000
-   速度: 341.34KB/s | 数据量: 2048.0KB | 总耗时: 6.40s
-[2026-11-30 07:40:44] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.84:8000
-   速度: 499.08KB/s | 数据量: 3072.0KB | 总耗时: 6.57s
-[2026-11-30 07:40:46] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.82:8000
-   速度: 214.14KB/s | 数据量: 2048.0KB | 总耗时: 9.96s
-[2026-11-30 07:40:46] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.85:8000
-   速度: 753.59KB/s | 数据量: 4096.0KB | 总耗时: 5.84s
-[2026-11-30 07:40:47] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.83:8000
-   速度: 204.54KB/s | 数据量: 2048.0KB | 总耗时: 10.43s
-[2026-11-30 07:40:47] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.88:8000
-   速度: 107.74KB/s | 数据量: 1024.0KB | 总耗时: 9.92s
-[2026-11-30 07:40:50] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.74:8000
-   速度: 147.07KB/s | 数据量: 1024.0KB | 总耗时: 7.38s
-[2026-11-30 07:40:50] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.105:8000
-   速度: 397.25KB/s | 数据量: 3072.0KB | 总耗时: 8.14s
-[2026-11-30 07:40:50] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.197:8000
-   速度: 538.05KB/s | 数据量: 3072.0KB | 总耗时: 6.10s
-[2026-11-30 07:40:51] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.179:8000
-   速度: 204.64KB/s | 数据量: 1024.0KB | 总耗时: 5.41s
-[2026-11-30 07:40:53] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.86:8000
-   速度: 176.95KB/s | 数据量: 2048.0KB | 总耗时: 11.98s
-[2026-11-30 07:40:54] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.113:8000
-   速度: 317.53KB/s | 数据量: 3072.0KB | 总耗时: 10.09s
-[2026-11-30 07:40:55] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.190:8000
-   速度: 138.52KB/s | 数据量: 1024.0KB | 总耗时: 7.80s
-[2026-11-30 07:40:55] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.173:8000
-   速度: 397.80KB/s | 数据量: 2048.0KB | 总耗时: 5.55s
-[2026-11-30 07:40:56] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.90:8000
-   速度: 78.33KB/s | 数据量: 1024.0KB | 总耗时: 13.47s
-[2026-11-30 07:40:57] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.196:8000
-   速度: 538.02KB/s | 数据量: 3072.0KB | 总耗时: 6.12s
-[2026-11-30 07:40:58] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.93:8000
-   速度: 377.01KB/s | 数据量: 4096.0KB | 总耗时: 11.28s
-[2026-11-30 07:40:58] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.47:8000
-   速度: 390.78KB/s | 数据量: 3072.0KB | 总耗时: 8.26s
-[2026-11-30 07:40:59] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.38:8000
-   速度: 265.99KB/s | 数据量: 2048.0KB | 总耗时: 8.10s
-[2026-11-30 07:40:59] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.92:8000
-   速度: 558.94KB/s | 数据量: 3072.0KB | 总耗时: 5.90s
-[2026-11-30 07:41:00] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.195:8000
-   速度: 405.87KB/s | 数据量: 2048.0KB | 总耗时: 5.45s
-[2026-11-30 07:41:00] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.112:8000
-   速度: 231.24KB/s | 数据量: 3072.0KB | 总耗时: 13.69s
-[2026-11-30 07:41:03] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.89:8000
-   速度: 648.14KB/s | 数据量: 4096.0KB | 总耗时: 6.73s
-[2026-11-30 07:41:03] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.91:8000
-   速度: 132.95KB/s | 数据量: 1024.0KB | 总耗时: 8.14s
-[2026-11-30 07:41:04] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.95:8000
-   速度: 199.69KB/s | 数据量: 1024.0KB | 总耗时: 5.54s
-[2026-11-30 07:41:05] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.96:8000
-   速度: 344.88KB/s | 数据量: 2048.0KB | 总耗时: 6.33s
-[2026-11-30 07:41:05] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.115:8000
-   速度: 138.14KB/s | 数据量: 1024.0KB | 总耗时: 7.82s
-[2026-11-30 07:41:06] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.98:8000
-   速度: 422.30KB/s | 数据量: 3072.0KB | 总耗时: 7.67s
-[2026-11-30 07:41:06] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.94:8000
-   速度: 344.44KB/s | 数据量: 2048.0KB | 总耗时: 6.33s
-[2026-11-30 07:41:09] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.101:8000
-   速度: 364.01KB/s | 数据量: 3072.0KB | 总耗时: 8.84s
-[2026-11-30 07:41:10] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.103:8000
-   速度: 441.21KB/s | 数据量: 3072.0KB | 总耗时: 7.37s
-[2026-11-30 07:41:10] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.143:8000
-   速度: 356.04KB/s | 数据量: 2048.0KB | 总耗时: 6.15s
-[2026-11-30 07:41:11] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.99:8000
-   速度: 89.19KB/s | 数据量: 1024.0KB | 总耗时: 11.90s
-[2026-11-30 07:41:11] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.144:8000
-   速度: 162.86KB/s | 数据量: 1024.0KB | 总耗时: 6.69s
-[2026-11-30 07:41:12] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.139:8000
-   速度: 696.01KB/s | 数据量: 4096.0KB | 总耗时: 6.30s
-[2026-11-30 07:41:13] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.180:8000
-   速度: 57.44KB/s | 数据量: 1024.0KB | 总耗时: 18.25s
-[2026-11-30 07:41:14] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.141:8000
-   速度: 422.96KB/s | 数据量: 3072.0KB | 总耗时: 7.68s
-[2026-11-30 07:41:16] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.110:8000
-   速度: 564.79KB/s | 数据量: 3072.0KB | 总耗时: 5.84s
-[2026-11-30 07:41:16] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.117:8000
-   速度: 237.50KB/s | 数据量: 3072.0KB | 总耗时: 13.34s
-[2026-11-30 07:41:16] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.116:8000
-   速度: 704.72KB/s | 数据量: 4096.0KB | 总耗时: 6.21s
-[2026-11-30 07:41:17] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.188:8000
-   速度: 190.70KB/s | 数据量: 1024.0KB | 总耗时: 5.78s
-[2026-11-30 07:41:18] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.140:8000
-   速度: 233.46KB/s | 数据量: 2048.0KB | 总耗时: 9.18s
-[2026-11-30 07:41:19] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.182:8000
-   速度: 529.32KB/s | 数据量: 3072.0KB | 总耗时: 7.21s
-[2026-11-30 07:41:21] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.185:8000
-   速度: 817.97KB/s | 数据量: 4096.0KB | 总耗时: 5.41s
-[2026-11-30 07:41:22] ❌ 测速失败: http://39.77.26.141:4002/rtp/239.253.254.100:8000
-   错误: HTTPConnectionPool(host='39.77.26.141', port=4002): Read timed out. | 域名: 39.77.26.141
-[2026-11-30 07:41:22] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.66:8000
-   速度: 63.07KB/s | 数据量: 1024.0KB | 总耗时: 16.65s
-[2026-11-30 07:41:22] ✅ 测速成功: http://173.208.234.146/live/cctv8.m3u8
-   速度: 205.08KB/s | 数据量: 0.2KB | 总耗时: 0.13s
-[2026-11-30 07:41:22] ✅ 测速成功: http://58.54.146.106:85/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 408.20KB/s | 数据量: 0.4KB | 总耗时: 0.54s
-[2026-11-30 07:41:22] ✅ 测速成功: http://116.52.173.8:1234/624878356
-   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 2.69s
-[2026-11-30 07:41:22] ✅ 测速成功: http://58.54.146.106:85/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 413.09KB/s | 数据量: 0.4KB | 总耗时: 0.51s
-[2026-11-30 07:41:22] ✅ 测速成功: http://49.70.189.149:60001/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 413.09KB/s | 数据量: 0.4KB | 总耗时: 0.51s
-[2026-11-30 07:41:23] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.177:8000
-   速度: 880.85KB/s | 数据量: 5120.0KB | 总耗时: 6.21s
-[2026-11-30 07:41:23] ✅ 测速成功: http://115.57.90.137:85/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 418.95KB/s | 数据量: 0.4KB | 总耗时: 0.42s
-[2026-11-30 07:41:23] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.142:8000
-   速度: 386.99KB/s | 数据量: 2048.0KB | 总耗时: 5.70s
-[2026-11-30 07:41:23] ❌ 测速失败: http://39.77.26.141:4002/rtp/239.253.254.253:8000
-   错误: HTTPConnectionPool(host='39.77.26.141', port=4002): Read timed out. | 域名: 39.77.26.141
-[2026-11-30 07:41:23] ✅ 测速成功: http://58.54.146.106:85/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 408.20KB/s | 数据量: 0.4KB | 总耗时: 0.55s
-[2026-11-30 07:41:24] ✅ 测速成功: http://116.52.173.8:1234/608807423
-   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.40s
-[2026-11-30 07:41:24] ✅ 测速成功: http://116.52.173.8:1234/673168256
-   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.46s
-[2026-11-30 07:41:24] ✅ 测速成功: http://58.54.146.106:85/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 408.20KB/s | 数据量: 0.4KB | 总耗时: 0.54s
-[2026-11-30 07:41:24] ✅ 测速成功: http://116.52.173.8:1234/608807420
-   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.48s
-[2026-11-30 07:41:24] ✅ 测速成功: http://116.52.173.8:1234/631780532
-   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.38s
-[2026-11-30 07:41:24] ✅ 测速成功: http://115.57.90.137:85/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 408.20KB/s | 数据量: 0.4KB | 总耗时: 0.40s
-[2026-11-30 07:41:24] ✅ 测速成功: http://173.208.234.146/live/cctv4.m3u8
-   速度: 175.78KB/s | 数据量: 0.2KB | 总耗时: 0.13s
-[2026-11-30 07:41:25] ✅ 测速成功: http://58.54.146.106:85/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 408.20KB/s | 数据量: 0.4KB | 总耗时: 0.56s
-[2026-11-30 07:41:25] ✅ 测速成功: http://116.52.173.8:1234/631780421
-   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.39s
-[2026-11-30 07:41:25] ✅ 测速成功: http://110.72.84.47:808/hls/14/index.m3u8
+测速日志 2026-11-30 13:33:24
+[2026-11-30 13:33:27] ✅ 测速成功: http://173.208.234.146/live/cctv8.m3u8
+   速度: 197.27KB/s | 数据量: 0.2KB | 总耗时: 0.21s
+[2026-11-30 13:33:27] ✅ 测速成功: http://115.57.90.137:85/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 418.95KB/s | 数据量: 0.4KB | 总耗时: 0.41s
+[2026-11-30 13:33:27] ✅ 测速成功: http://49.70.189.149:60001/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 413.09KB/s | 数据量: 0.4KB | 总耗时: 0.42s
+[2026-11-30 13:33:27] ✅ 测速成功: http://58.54.146.106:85/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 408.20KB/s | 数据量: 0.4KB | 总耗时: 0.43s
+[2026-11-30 13:33:27] ✅ 测速成功: http://58.54.146.106:85/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 413.09KB/s | 数据量: 0.4KB | 总耗时: 0.43s
+[2026-11-30 13:33:27] ✅ 测速成功: http://58.54.146.106:85/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 408.20KB/s | 数据量: 0.4KB | 总耗时: 0.45s
+[2026-11-30 13:33:30] ❌ 测速失败: http://58.54.146.106:85/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
+   错误: HTTPConnectionPool(host='58.54.146.106', port=85): Max retries exceeded with url: /tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0 (Caused by ConnectTimeoutError(<HTTPConnection(host='58.54.146.106', port=85) at 0x7bb37407f530>, 'Connection to 58.54.146.106 timed out. (connect timeout=3.05)')) | 域名: 58.54.146.106
+[2026-11-30 13:33:30] ✅ 测速成功: http://116.52.173.8:1234/631780421
+   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 3.17s
+[2026-11-30 13:33:30] ✅ 测速成功: http://116.52.173.8:1234/608807419
+   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 2.73s
+[2026-11-30 13:33:30] ✅ 测速成功: http://116.52.173.8:1234/608807420
+   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 3.60s
+[2026-11-30 13:33:30] ✅ 测速成功: http://116.52.173.8:1234/624878356
+   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 3.61s
+[2026-11-30 13:33:30] ✅ 测速成功: http://116.52.173.8:1234/631780532
+   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 3.20s
+[2026-11-30 13:33:30] ✅ 测速成功: http://116.52.173.8:1234/673168256
+   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 3.62s
+[2026-11-30 13:33:30] ✅ 测速成功: http://116.52.173.8:1234/608807416
+   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 3.22s
+[2026-11-30 13:33:30] ✅ 测速成功: http://115.57.90.137:85/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 408.20KB/s | 数据量: 0.4KB | 总耗时: 0.41s
+[2026-11-30 13:33:30] ✅ 测速成功: http://116.52.173.8:1234/608807423
+   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 3.67s
+[2026-11-30 13:33:30] ✅ 测速成功: http://173.208.234.146/live/cctv4.m3u8
+   速度: 197.27KB/s | 数据量: 0.2KB | 总耗时: 0.21s
+[2026-11-30 13:33:30] ✅ 测速成功: http://173.208.234.146/live/cctv6.m3u8
+   速度: 205.08KB/s | 数据量: 0.2KB | 总耗时: 0.20s
+[2026-11-30 13:33:30] ✅ 测速成功: http://110.72.84.47:808/hls/14/index.m3u8
+   速度: 238.28KB/s | 数据量: 0.2KB | 总耗时: 0.41s
+[2026-11-30 13:33:30] ✅ 测速成功: http://58.54.146.106:85/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 422.85KB/s | 数据量: 0.4KB | 总耗时: 0.43s
+[2026-11-30 13:33:30] ✅ 测速成功: http://58.54.146.106:85/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 408.20KB/s | 数据量: 0.4KB | 总耗时: 0.45s
+[2026-11-30 13:33:31] ✅ 测速成功: http://173.208.234.146/live/cctv10.m3u8
+   速度: 208.01KB/s | 数据量: 0.2KB | 总耗时: 0.20s
+[2026-11-30 13:33:31] ✅ 测速成功: http://173.208.234.146/live/cctv12.m3u8
+   速度: 208.01KB/s | 数据量: 0.2KB | 总耗时: 0.20s
+[2026-11-30 13:33:31] ✅ 测速成功: http://58.54.146.106:85/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 413.09KB/s | 数据量: 0.4KB | 总耗时: 0.45s
+[2026-11-30 13:33:31] ✅ 测速成功: http://116.52.173.8:1234/673168121
+   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.22s
+[2026-11-30 13:33:31] ✅ 测速成功: http://116.52.173.8:1234/624878405
+   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.11s
+[2026-11-30 13:33:31] ✅ 测速成功: http://116.52.173.8:1234/673168140
+   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.21s
+[2026-11-30 13:33:32] ✅ 测速成功: http://58.54.146.106:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 413.09KB/s | 数据量: 0.4KB | 总耗时: 1.20s
+[2026-11-30 13:33:32] ✅ 测速成功: http://58.54.146.106:85/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 413.09KB/s | 数据量: 0.4KB | 总耗时: 0.43s
+[2026-11-30 13:33:32] ✅ 测速成功: http://58.54.146.106:85/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 413.09KB/s | 数据量: 0.4KB | 总耗时: 0.42s
+[2026-11-30 13:33:32] ✅ 测速成功: http://116.52.173.8:1234/667987558
+   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.16s
+[2026-11-30 13:33:32] ✅ 测速成功: http://115.57.90.137:85/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 423.83KB/s | 数据量: 0.4KB | 总耗时: 0.42s
+[2026-11-30 13:33:32] ✅ 测速成功: http://116.52.173.8:1234/641886773
+   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.94s
+[2026-11-30 13:33:32] ✅ 测速成功: http://49.70.189.149:60001/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 413.09KB/s | 数据量: 0.4KB | 总耗时: 0.46s
+[2026-11-30 13:33:32] ✅ 测速成功: http://110.72.84.47:808/hls/61/index.m3u8
+   速度: 247.07KB/s | 数据量: 0.2KB | 总耗时: 0.41s
+[2026-11-30 13:33:32] ✅ 测速成功: http://116.52.173.8:1234/624878440
+   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.13s
+[2026-11-30 13:33:32] ✅ 测速成功: http://115.57.90.137:85/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 417.97KB/s | 数据量: 0.4KB | 总耗时: 0.40s
+[2026-11-30 13:33:32] ✅ 测速成功: http://110.72.84.47:808/hls/11/index.m3u8
+   速度: 241.21KB/s | 数据量: 0.2KB | 总耗时: 0.42s
+[2026-11-30 13:33:33] ✅ 测速成功: http://58.54.146.106:85/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 408.20KB/s | 数据量: 0.4KB | 总耗时: 2.46s
+[2026-11-30 13:33:33] ✅ 测速成功: http://115.57.90.137:85/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.42s
+[2026-11-30 13:33:33] ✅ 测速成功: http://110.72.84.47:808/hls/1008/index.m3u8
    速度: 238.28KB/s | 数据量: 0.2KB | 总耗时: 0.43s
-[2026-11-30 07:41:25] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.183:8000
-   速度: 185.21KB/s | 数据量: 2048.0KB | 总耗时: 11.47s
-[2026-11-30 07:41:25] ✅ 测速成功: http://116.52.173.8:1234/608807416
-   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.40s
-[2026-11-30 07:41:25] ✅ 测速成功: http://173.208.234.146/live/cctv6.m3u8
-   速度: 205.08KB/s | 数据量: 0.2KB | 总耗时: 0.13s
-[2026-11-30 07:41:25] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.189:8000
-   速度: 75.51KB/s | 数据量: 1024.0KB | 总耗时: 13.98s
-[2026-11-30 07:41:25] ✅ 测速成功: http://116.52.173.8:1234/608807419
-   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.43s
-[2026-11-30 07:41:25] ✅ 测速成功: http://58.54.146.106:85/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 422.85KB/s | 数据量: 0.4KB | 总耗时: 0.53s
-[2026-11-30 07:41:25] ✅ 测速成功: http://173.208.234.146/live/cctv10.m3u8
-   速度: 204.10KB/s | 数据量: 0.2KB | 总耗时: 0.13s
-[2026-11-30 07:41:25] ✅ 测速成功: http://110.72.84.47:808/hls/5/index.m3u8
-   速度: 243.16KB/s | 数据量: 0.2KB | 总耗时: 0.45s
-[2026-11-30 07:41:25] ✅ 测速成功: http://173.208.234.146/live/cctv12.m3u8
-   速度: 208.01KB/s | 数据量: 0.2KB | 总耗时: 0.13s
-[2026-11-30 07:41:25] ✅ 测速成功: http://58.54.146.106:85/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 408.20KB/s | 数据量: 0.4KB | 总耗时: 0.51s
-[2026-11-30 07:41:26] ✅ 测速成功: http://116.52.173.8:1234/641886773
-   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.44s
-[2026-11-30 07:41:26] ✅ 测速成功: http://58.54.146.106:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 413.09KB/s | 数据量: 0.4KB | 总耗时: 0.54s
-[2026-11-30 07:41:26] ✅ 测速成功: http://58.54.146.106:85/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 413.09KB/s | 数据量: 0.4KB | 总耗时: 0.50s
-[2026-11-30 07:41:26] ✅ 测速成功: http://39.77.26.141:4002/rtp/239.253.254.184:8000
-   速度: 88.53KB/s | 数据量: 1024.0KB | 总耗时: 11.96s
-[2026-11-30 07:41:26] ✅ 测速成功: http://116.52.173.8:1234/673168121
-   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.39s
-[2026-11-30 07:41:26] ✅ 测速成功: http://115.57.90.137:85/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 423.83KB/s | 数据量: 0.4KB | 总耗时: 0.41s
-[2026-11-30 07:41:26] ✅ 测速成功: http://58.54.146.106:85/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 413.09KB/s | 数据量: 0.4KB | 总耗时: 0.54s
-[2026-11-30 07:41:26] ✅ 测速成功: http://116.52.173.8:1234/673168140
-   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.39s
-[2026-11-30 07:41:26] ✅ 测速成功: http://58.54.146.106:85/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 413.09KB/s | 数据量: 0.4KB | 总耗时: 0.50s
-[2026-11-30 07:41:26] ✅ 测速成功: http://116.52.173.8:1234/624878405
-   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.41s
-[2026-11-30 07:41:27] ✅ 测速成功: http://110.72.84.47:808/hls/61/index.m3u8
-   速度: 248.05KB/s | 数据量: 0.2KB | 总耗时: 0.45s
-[2026-11-30 07:41:27] ✅ 测速成功: http://49.70.189.149:60001/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 413.09KB/s | 数据量: 0.4KB | 总耗时: 0.50s
-[2026-11-30 07:41:27] ✅ 测速成功: http://115.57.90.137:85/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
+[2026-11-30 13:33:33] ✅ 测速成功: http://115.57.90.137:85/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.41s
+[2026-11-30 13:33:33] ✅ 测速成功: http://110.72.84.47:808/hls/34/index.m3u8
+   速度: 241.21KB/s | 数据量: 0.2KB | 总耗时: 0.43s
+[2026-11-30 13:33:33] ✅ 测速成功: http://116.52.173.8:1234/673168223
+   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.11s
+[2026-11-30 13:33:33] ✅ 测速成功: http://60.220.167.80:9003/hls/24/index.m3u8
+   速度: 178.71KB/s | 数据量: 0.2KB | 总耗时: 0.44s
+[2026-11-30 13:33:33] ✅ 测速成功: http://116.52.173.8:1234/952383261
+   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.12s
+[2026-11-30 13:33:33] ✅ 测速成功: http://115.57.90.137:85/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.41s
+[2026-11-30 13:33:33] ✅ 测速成功: http://110.72.84.47:808/hls/29/index.m3u8
+   速度: 158.20KB/s | 数据量: 0.2KB | 总耗时: 0.40s
+[2026-11-30 13:33:33] ✅ 测速成功: http://115.57.90.137:85/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.41s
+[2026-11-30 13:33:33] ✅ 测速成功: http://110.72.84.47:808/hls/25/index.m3u8
+   速度: 240.23KB/s | 数据量: 0.2KB | 总耗时: 0.42s
+[2026-11-30 13:33:33] ✅ 测速成功: http://115.57.90.137:85/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.42s
+[2026-11-30 13:33:33] ❌ 测速失败: http://110.72.84.47:808/hls/5/index.m3u8
+   错误: HTTPConnectionPool(host='110.72.84.47', port=808): Max retries exceeded with url: /hls/5/index.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='110.72.84.47', port=808) at 0x7bb373e4f9b0>, 'Connection to 110.72.84.47 timed out. (connect timeout=3.05)')) | 域名: 110.72.84.47
+[2026-11-30 13:33:33] ✅ 测速成功: http://110.72.84.47:808/hls/1005/index.m3u8
+   速度: 237.30KB/s | 数据量: 0.2KB | 总耗时: 0.42s
+[2026-11-30 13:33:33] ✅ 测速成功: http://110.72.84.47:808/hls/137/index.m3u8
+   速度: 241.21KB/s | 数据量: 0.2KB | 总耗时: 0.41s
+[2026-11-30 13:33:33] ✅ 测速成功: http://123.138.216.44:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.42s
+[2026-11-30 13:33:33] ✅ 测速成功: http://58.54.146.106:85/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 417.97KB/s | 数据量: 0.4KB | 总耗时: 0.43s
+[2026-11-30 13:33:34] ✅ 测速成功: http://61.138.99.166:10080/hls/89/index.m3u8
+   速度: 229.49KB/s | 数据量: 0.2KB | 总耗时: 0.42s
+[2026-11-30 13:33:34] ✅ 测速成功: http://60.220.167.80:9003/hls/35/index.m3u8
+   速度: 179.69KB/s | 数据量: 0.2KB | 总耗时: 0.42s
+[2026-11-30 13:33:34] ✅ 测速成功: http://115.57.90.137:85/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.41s
+[2026-11-30 13:33:34] ✅ 测速成功: http://110.72.84.47:808/hls/33/index.m3u8
+   速度: 241.21KB/s | 数据量: 0.2KB | 总耗时: 0.42s
+[2026-11-30 13:33:34] ✅ 测速成功: http://60.187.246.34:85/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.39s
+[2026-11-30 13:33:34] ✅ 测速成功: http://115.57.90.137:85/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 417.97KB/s | 数据量: 0.4KB | 总耗时: 0.40s
+[2026-11-30 13:33:34] ✅ 测速成功: http://61.138.99.166:10080/hls/88/index.m3u8
+   速度: 229.49KB/s | 数据量: 0.2KB | 总耗时: 0.44s
+[2026-11-30 13:33:34] ✅ 测速成功: http://play.kankanlive.com/live/1711956137852982.m3u8
+   速度: 249.02KB/s | 数据量: 0.2KB | 总耗时: 1.22s
+[2026-11-30 13:33:34] ✅ 测速成功: http://116.52.173.8:1234/956923145
+   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.21s
+[2026-11-30 13:33:35] ✅ 测速成功: http://116.52.173.8:1234/849116810
+   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.12s
+[2026-11-30 13:33:35] ✅ 测速成功: http://116.52.173.8:1234/651632648
+   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.22s
+[2026-11-30 13:33:35] ✅ 测速成功: http://116.52.173.8:1234/630287636
+   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.83s
+[2026-11-30 13:33:35] ✅ 测速成功: http://115.57.90.137:85/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.41s
+[2026-11-30 13:33:35] ✅ 测速成功: http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
+   速度: 498.05KB/s | 数据量: 0.5KB | 总耗时: 1.48s
+[2026-11-30 13:33:35] ✅ 测速成功: http://110.72.84.47:808/hls/9/index.m3u8
+   速度: 236.33KB/s | 数据量: 0.2KB | 总耗时: 0.42s
+[2026-11-30 13:33:35] ✅ 测速成功: http://175.24.134.198:1234/849119120
+   速度: 7310.55KB/s | 数据量: 7.3KB | 总耗时: 1.13s
+[2026-11-30 13:33:35] ✅ 测速成功: http://116.52.173.8:1234/608831231
+   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.14s
+[2026-11-30 13:33:36] ✅ 测速成功: http://116.52.173.8:1234/738910914
+   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 2.14s
+[2026-11-30 13:33:36] ✅ 测速成功: http://101.66.198.121:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=0&authid=0
+   速度: 2426.74KB/s | 数据量: 2.9KB | 总耗时: 0.42s
+[2026-11-30 13:33:36] ✅ 测速成功: http://tv.8610000.cn:555/gdtv/gdtv.php?id=43
+   速度: 543.95KB/s | 数据量: 0.5KB | 总耗时: 0.93s
+[2026-11-30 13:33:36] ✅ 测速成功: http://58.54.146.106:85/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 417.97KB/s | 数据量: 0.4KB | 总耗时: 0.43s
+[2026-11-30 13:33:36] ✅ 测速成功: http://110.72.84.47:808/hls/1/index.m3u8
+   速度: 237.30KB/s | 数据量: 0.2KB | 总耗时: 0.41s
+[2026-11-30 13:33:36] ✅ 测速成功: http://61.138.99.166:10080/hls/99/index.m3u8
+   速度: 229.49KB/s | 数据量: 0.2KB | 总耗时: 0.44s
+[2026-11-30 13:33:36] ✅ 测速成功: http://101.66.195.24:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=0&authid=0
+   速度: 2864.26KB/s | 数据量: 2.9KB | 总耗时: 0.40s
+[2026-11-30 13:33:36] ✅ 测速成功: http://116.52.173.8:1234/947472496
+   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.09s
+[2026-11-30 13:33:36] ✅ 测速成功: http://116.52.173.8:1234/962042070
+   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.13s
+[2026-11-30 13:33:36] ✅ 测速成功: http://101.66.198.121:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=0&authid=0
+   速度: 2864.26KB/s | 数据量: 2.9KB | 总耗时: 0.40s
+[2026-11-30 13:33:37] ✅ 测速成功: http://116.52.173.8:1234/790187291
+   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.12s
+[2026-11-30 13:33:37] ✅ 测速成功: http://116.52.173.8:1234/947472502
+   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.18s
+[2026-11-30 13:33:37] ✅ 测速成功: http://115.57.90.137:85/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0
    速度: 417.97KB/s | 数据量: 0.4KB | 总耗时: 0.41s
-[2026-11-30 07:41:27] ✅ 测速成功: http://110.72.84.47:808/hls/11/index.m3u8
+[2026-11-30 13:33:37] ✅ 测速成功: http://110.185.237.164:8888/hls/30/index.m3u8
    速度: 240.23KB/s | 数据量: 0.2KB | 总耗时: 0.43s
-[2026-11-30 07:41:27] ✅ 测速成功: http://116.52.173.8:1234/667987558
-   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.48s
-[2026-11-30 07:41:27] ✅ 测速成功: http://116.52.173.8:1234/624878440
-   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.44s
-[2026-11-30 07:41:27] ✅ 测速成功: http://115.57.90.137:85/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.41s
-[2026-11-30 07:41:27] ✅ 测速成功: http://115.57.90.137:85/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.41s
-[2026-11-30 07:41:27] ✅ 测速成功: http://110.72.84.47:808/hls/1008/index.m3u8
-   速度: 241.21KB/s | 数据量: 0.2KB | 总耗时: 0.44s
-[2026-11-30 07:41:27] ✅ 测速成功: http://60.220.167.80:9003/hls/24/index.m3u8
-   速度: 178.71KB/s | 数据量: 0.2KB | 总耗时: 0.42s
-[2026-11-30 07:41:27] ✅ 测速成功: http://110.72.84.47:808/hls/34/index.m3u8
-   速度: 241.21KB/s | 数据量: 0.2KB | 总耗时: 0.45s
-[2026-11-30 07:41:27] ✅ 测速成功: http://115.57.90.137:85/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.41s
-[2026-11-30 07:41:27] ✅ 测速成功: http://116.52.173.8:1234/673168223
-   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.39s
-[2026-11-30 07:41:27] ✅ 测速成功: http://115.57.90.137:85/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.41s
-[2026-11-30 07:41:27] ✅ 测速成功: http://110.72.84.47:808/hls/29/index.m3u8
-   速度: 239.26KB/s | 数据量: 0.2KB | 总耗时: 0.44s
-[2026-11-30 07:41:28] ✅ 测速成功: http://115.57.90.137:85/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.41s
-[2026-11-30 07:41:28] ✅ 测速成功: http://110.72.84.47:808/hls/25/index.m3u8
-   速度: 242.19KB/s | 数据量: 0.2KB | 总耗时: 0.44s
-[2026-11-30 07:41:28] ✅ 测速成功: http://110.72.84.47:808/hls/1005/index.m3u8
-   速度: 238.28KB/s | 数据量: 0.2KB | 总耗时: 0.43s
-[2026-11-30 07:41:28] ✅ 测速成功: http://110.72.84.47:808/hls/137/index.m3u8
-   速度: 242.19KB/s | 数据量: 0.2KB | 总耗时: 0.45s
-[2026-11-30 07:41:28] ✅ 测速成功: http://116.52.173.8:1234/952383261
-   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.39s
-[2026-11-30 07:41:28] ✅ 测速成功: http://123.138.216.44:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.42s
-[2026-11-30 07:41:28] ✅ 测速成功: http://58.54.146.106:85/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 417.97KB/s | 数据量: 0.4KB | 总耗时: 0.50s
-[2026-11-30 07:41:28] ✅ 测速成功: http://61.138.99.166:10080/hls/89/index.m3u8
-   速度: 229.49KB/s | 数据量: 0.2KB | 总耗时: 0.43s
-[2026-11-30 07:41:28] ✅ 测速成功: http://115.57.90.137:85/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.40s
-[2026-11-30 07:41:28] ✅ 测速成功: http://60.220.167.80:9003/hls/35/index.m3u8
-   速度: 178.71KB/s | 数据量: 0.2KB | 总耗时: 0.45s
-[2026-11-30 07:41:28] ✅ 测速成功: http://110.72.84.47:808/hls/33/index.m3u8
-   速度: 243.16KB/s | 数据量: 0.2KB | 总耗时: 0.44s
-[2026-11-30 07:41:28] ✅ 测速成功: http://60.187.246.34:85/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.51s
-[2026-11-30 07:41:28] ✅ 测速成功: http://61.138.99.166:10080/hls/88/index.m3u8
-   速度: 231.45KB/s | 数据量: 0.2KB | 总耗时: 0.43s
-[2026-11-30 07:41:29] ✅ 测速成功: http://115.57.90.137:85/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 417.97KB/s | 数据量: 0.4KB | 总耗时: 0.42s
-[2026-11-30 07:41:29] ✅ 测速成功: http://116.52.173.8:1234/630287636
-   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.40s
-[2026-11-30 07:41:29] ✅ 测速成功: http://116.52.173.8:1234/956923145
-   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.40s
-[2026-11-30 07:41:29] ✅ 测速成功: http://116.52.173.8:1234/738910914
-   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.41s
-[2026-11-30 07:41:29] ✅ 测速成功: http://play.kankanlive.com/live/1711956137852982.m3u8
-   速度: 249.02KB/s | 数据量: 0.2KB | 总耗时: 1.96s
-[2026-11-30 07:41:29] ✅ 测速成功: http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
-   速度: 498.05KB/s | 数据量: 0.5KB | 总耗时: 1.12s
-[2026-11-30 07:41:29] ✅ 测速成功: http://116.52.173.8:1234/651632648
-   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.45s
-[2026-11-30 07:41:29] ✅ 测速成功: http://116.52.173.8:1234/849116810
-   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.45s
-[2026-11-30 07:41:30] ✅ 测速成功: http://175.24.134.198:1234/849119120
-   速度: 7311.52KB/s | 数据量: 7.3KB | 总耗时: 0.84s
-[2026-11-30 07:41:30] ✅ 测速成功: http://115.57.90.137:85/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.42s
-[2026-11-30 07:41:30] ✅ 测速成功: http://110.72.84.47:808/hls/9/index.m3u8
-   速度: 243.16KB/s | 数据量: 0.2KB | 总耗时: 0.44s
-[2026-11-30 07:41:30] ✅ 测速成功: http://101.66.198.121:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=0&authid=0
-   速度: 2858.40KB/s | 数据量: 2.9KB | 总耗时: 0.40s
-[2026-11-30 07:41:30] ✅ 测速成功: http://58.54.146.106:85/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 417.97KB/s | 数据量: 0.4KB | 总耗时: 0.54s
-[2026-11-30 07:41:30] ✅ 测速成功: http://110.72.84.47:808/hls/1/index.m3u8
-   速度: 238.28KB/s | 数据量: 0.2KB | 总耗时: 0.44s
-[2026-11-30 07:41:30] ✅ 测速成功: http://tv.8610000.cn:555/gdtv/gdtv.php?id=43
-   速度: 543.95KB/s | 数据量: 0.5KB | 总耗时: 1.07s
-[2026-11-30 07:41:30] ✅ 测速成功: http://116.52.173.8:1234/608831231
-   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.40s
-[2026-11-30 07:41:31] ✅ 测速成功: http://61.138.99.166:10080/hls/99/index.m3u8
-   速度: 229.49KB/s | 数据量: 0.2KB | 总耗时: 0.43s
-[2026-11-30 07:41:31] ✅ 测速成功: http://101.66.195.24:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=0&authid=0
-   速度: 2868.16KB/s | 数据量: 2.9KB | 总耗时: 0.40s
-[2026-11-30 07:41:31] ✅ 测速成功: http://116.52.173.8:1234/947472496
-   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.39s
-[2026-11-30 07:41:31] ✅ 测速成功: http://116.52.173.8:1234/962042070
-   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.39s
-[2026-11-30 07:41:31] ✅ 测速成功: http://101.66.198.121:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=0&authid=0
-   速度: 2868.16KB/s | 数据量: 2.9KB | 总耗时: 0.39s
-[2026-11-30 07:41:31] ✅ 测速成功: http://116.52.173.8:1234/947472502
-   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.44s
-[2026-11-30 07:41:31] ✅ 测速成功: http://115.57.90.137:85/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0
+[2026-11-30 13:33:37] ✅ 测速成功: http://cfss.cc/cdn/dy/cctv_video.flv
+   速度: 255.57KB/s | 数据量: 2048.0KB | 总耗时: 10.58s
+[2026-11-30 13:33:37] ✅ 测速成功: http://60.220.167.80:9003/hls/34/index.m3u8
+   速度: 179.69KB/s | 数据量: 0.2KB | 总耗时: 0.43s
+[2026-11-30 13:33:37] ✅ 测速成功: http://110.72.84.47:808/hls/18/index.m3u8
+   速度: 242.19KB/s | 数据量: 0.2KB | 总耗时: 0.42s
+[2026-11-30 13:33:37] ✅ 测速成功: http://116.52.173.8:1234/623899368
+   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.13s
+[2026-11-30 13:33:38] ✅ 测速成功: http://116.52.173.8:1234/783847495
+   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.14s
+[2026-11-30 13:33:38] ✅ 测速成功: http://61.138.99.166:10080/hls/93/index.m3u8
+   速度: 235.35KB/s | 数据量: 0.2KB | 总耗时: 0.43s
+[2026-11-30 13:33:38] ✅ 测速成功: http://116.52.173.8:1234/947472500
+   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.86s
+[2026-11-30 13:33:38] ✅ 测速成功: http://61.138.99.166:10080/hls/96/index.m3u8
+   速度: 229.49KB/s | 数据量: 0.2KB | 总耗时: 0.44s
+[2026-11-30 13:33:38] ✅ 测速成功: http://116.52.173.8:1234/630291707
+   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.12s
+[2026-11-30 13:33:38] ✅ 测速成功: http://49.66.187.254:60001/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 417.97KB/s | 数据量: 0.4KB | 总耗时: 0.43s
+[2026-11-30 13:33:38] ✅ 测速成功: http://60.187.246.34:85/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.45s
+[2026-11-30 13:33:38] ✅ 测速成功: http://116.52.173.8:1234/738910535
+   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.12s
+[2026-11-30 13:33:38] ✅ 测速成功: http://116.52.173.8:1234/947472506
+   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.21s
+[2026-11-30 13:33:39] ✅ 测速成功: http://101.66.195.24:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=0&authid=0
+   速度: 2858.40KB/s | 数据量: 2.9KB | 总耗时: 0.56s
+[2026-11-30 13:33:39] ✅ 测速成功: http://116.52.173.8:1234/609154353
+   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.11s
+[2026-11-30 13:33:39] ✅ 测速成功: http://by4.nty.tv189.cn/live/tm-yssxws-4000k.m3u8
+   速度: 443.36KB/s | 数据量: 0.4KB | 总耗时: 0.55s
+[2026-11-30 13:33:39] ✅ 测速成功: http://101.66.199.74:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=0&authid=0
+   速度: 2858.40KB/s | 数据量: 2.9KB | 总耗时: 0.99s
+[2026-11-30 13:33:39] ✅ 测速成功: http://116.52.173.8:1234/961023778
+   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.22s
+[2026-11-30 13:33:39] ✅ 测速成功: http://101.66.199.74:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=0&authid=0
+   速度: 2858.40KB/s | 数据量: 2.9KB | 总耗时: 0.78s
+[2026-11-30 13:33:39] ✅ 测速成功: http://110.72.84.47:808/hls/17/index.m3u8
+   速度: 242.19KB/s | 数据量: 0.2KB | 总耗时: 0.40s
+[2026-11-30 13:33:40] ✅ 测速成功: http://101.66.198.121:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=0&authid=0
+   速度: 2858.40KB/s | 数据量: 2.9KB | 总耗时: 0.61s
+[2026-11-30 13:33:40] ✅ 测速成功: http://101.66.195.24:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=0&authid=0
+   速度: 2858.40KB/s | 数据量: 2.9KB | 总耗时: 0.54s
+[2026-11-30 13:33:40] ✅ 测速成功: http://110.72.84.47:808/hls/20/index.m3u8
+   速度: 241.21KB/s | 数据量: 0.2KB | 总耗时: 0.42s
+[2026-11-30 13:33:40] ✅ 测速成功: http://110.72.84.47:808/hls/1009/index.m3u8
+   速度: 237.30KB/s | 数据量: 0.2KB | 总耗时: 0.43s
+[2026-11-30 13:33:40] ❌ 测速失败: http://175.24.134.198:1234/956904896
+   错误: HTTPConnectionPool(host='175.24.134.198', port=1234): Max retries exceeded with url: /956904896 (Caused by ConnectTimeoutError(<HTTPConnection(host='175.24.134.198', port=1234) at 0x7bb373e4e450>, 'Connection to 175.24.134.198 timed out. (connect timeout=3.05)')) | 域名: 175.24.134.198
+[2026-11-30 13:33:40] ✅ 测速成功: http://115.57.90.137:85/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0
    速度: 417.97KB/s | 数据量: 0.4KB | 总耗时: 0.41s
-[2026-11-30 07:41:31] ✅ 测速成功: http://110.185.237.164:8888/hls/30/index.m3u8
-   速度: 240.23KB/s | 数据量: 0.2KB | 总耗时: 0.54s
-[2026-11-30 07:41:32] ✅ 测速成功: http://116.52.173.8:1234/790187291
-   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.40s
-[2026-11-30 07:41:32] ✅ 测速成功: http://116.52.173.8:1234/947472500
-   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.43s
-[2026-11-30 07:41:32] ✅ 测速成功: http://60.220.167.80:9003/hls/34/index.m3u8
-   速度: 178.71KB/s | 数据量: 0.2KB | 总耗时: 0.43s
-[2026-11-30 07:41:32] ✅ 测速成功: http://110.72.84.47:808/hls/18/index.m3u8
-   速度: 243.16KB/s | 数据量: 0.2KB | 总耗时: 0.43s
-[2026-11-30 07:41:32] ✅ 测速成功: http://61.138.99.166:10080/hls/93/index.m3u8
-   速度: 232.42KB/s | 数据量: 0.2KB | 总耗时: 0.43s
-[2026-11-30 07:41:32] ✅ 测速成功: http://116.52.173.8:1234/623899368
-   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.47s
-[2026-11-30 07:41:32] ✅ 测速成功: http://175.24.134.198:1234/956904896
-   速度: 7311.52KB/s | 数据量: 7.3KB | 总耗时: 0.63s
-[2026-11-30 07:41:32] ✅ 测速成功: http://116.52.173.8:1234/783847495
-   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.39s
-[2026-11-30 07:41:33] ✅ 测速成功: http://61.138.99.166:10080/hls/96/index.m3u8
-   速度: 229.49KB/s | 数据量: 0.2KB | 总耗时: 0.45s
-[2026-11-30 07:41:33] ✅ 测速成功: http://49.66.187.254:60001/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 417.97KB/s | 数据量: 0.4KB | 总耗时: 0.50s
-[2026-11-30 07:41:33] ✅ 测速成功: http://60.187.246.34:85/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.52s
-[2026-11-30 07:41:33] ✅ 测速成功: http://116.52.173.8:1234/630291707
-   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.42s
-[2026-11-30 07:41:33] ✅ 测速成功: http://116.52.173.8:1234/738910535
-   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.40s
-[2026-11-30 07:41:33] ✅ 测速成功: http://110.72.84.47:808/hls/36/index.m3u8
-   速度: 228.52KB/s | 数据量: 0.2KB | 总耗时: 0.45s
-[2026-11-30 07:41:33] ✅ 测速成功: http://101.66.195.24:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=0&authid=0
-   速度: 2858.40KB/s | 数据量: 2.9KB | 总耗时: 0.40s
-[2026-11-30 07:41:33] ✅ 测速成功: http://116.52.173.8:1234/947472506
-   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.45s
-[2026-11-30 07:41:34] ✅ 测速成功: http://101.66.199.74:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=0&authid=0
-   速度: 2858.40KB/s | 数据量: 2.9KB | 总耗时: 0.44s
-[2026-11-30 07:41:34] ✅ 测速成功: http://101.66.199.74:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=0&authid=0
-   速度: 2856.45KB/s | 数据量: 2.9KB | 总耗时: 0.47s
-[2026-11-30 07:41:34] ✅ 测速成功: http://101.66.198.121:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=0&authid=0
-   速度: 2856.45KB/s | 数据量: 2.9KB | 总耗时: 0.40s
-[2026-11-30 07:41:34] ✅ 测速成功: http://110.72.84.47:808/hls/17/index.m3u8
-   速度: 243.16KB/s | 数据量: 0.2KB | 总耗时: 0.45s
-[2026-11-30 07:41:34] ✅ 测速成功: http://116.52.173.8:1234/609154353
-   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.39s
-[2026-11-30 07:41:34] ✅ 测速成功: http://101.66.195.24:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=0&authid=0
-   速度: 2856.45KB/s | 数据量: 2.9KB | 总耗时: 0.43s
-[2026-11-30 07:41:34] ✅ 测速成功: http://116.52.173.8:1234/961023778
-   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.43s
-[2026-11-30 07:41:34] ✅ 测速成功: http://by4.nty.tv189.cn/live/tm-yssxws-4000k.m3u8
-   速度: 443.36KB/s | 数据量: 0.4KB | 总耗时: 1.06s
-[2026-11-30 07:41:34] ✅ 测速成功: http://110.72.84.47:808/hls/20/index.m3u8
-   速度: 242.19KB/s | 数据量: 0.2KB | 总耗时: 0.44s
-[2026-11-30 07:41:34] ✅ 测速成功: http://110.72.84.47:808/hls/1009/index.m3u8
-   速度: 238.28KB/s | 数据量: 0.2KB | 总耗时: 0.45s
-[2026-11-30 07:41:35] ✅ 测速成功: http://115.57.90.137:85/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 417.97KB/s | 数据量: 0.4KB | 总耗时: 0.41s
-[2026-11-30 07:41:35] ✅ 测速成功: http://115.57.90.137:85/tsfile/live/0110_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 417.97KB/s | 数据量: 0.4KB | 总耗时: 0.41s
-[2026-11-30 07:41:35] ✅ 测速成功: http://61.138.99.166:10080/hls/92/index.m3u8
-   速度: 229.49KB/s | 数据量: 0.2KB | 总耗时: 0.43s
-[2026-11-30 07:41:35] ✅ 测速成功: http://stream.jinjiang.tv/1/sd/live.m3u8?zfud
-   速度: 316.41KB/s | 数据量: 0.3KB | 总耗时: 0.73s
-[2026-11-30 07:41:35] ✅ 测速成功: http://116.52.173.8:1234/738910838
-   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.38s
-[2026-11-30 07:41:35] ✅ 测速成功: http://101.66.198.121:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=0&authid=0
-   速度: 2858.40KB/s | 数据量: 2.9KB | 总耗时: 0.60s
-[2026-11-30 07:41:35] ✅ 测速成功: http://101.66.195.24:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=0&authid=0
-   速度: 2858.40KB/s | 数据量: 2.9KB | 总耗时: 0.88s
-[2026-11-30 07:41:36] ✅ 测速成功: http://cfss.cc/cdn/dy/cctv_video.flv
-   速度: 288.12KB/s | 数据量: 3072.0KB | 总耗时: 14.24s
-[2026-11-30 07:41:36] ✅ 测速成功: http://jy.bhzz.today:2026/YY1/WMHS.php?id=3e1c841a88936f25&t=1067366677706926791&line=2&token=xxx
-   速度: 2332.20KB/s | 数据量: 12288.0KB | 总耗时: 7.47s
-[2026-11-30 07:41:36] ✅ 测速成功: http://jy.bhzz.today:2026/YY1/WMHS.php?id=3e1c841a88936f25&t=743958446150567809&line=1&token=xxx
-   速度: 2312.39KB/s | 数据量: 12288.0KB | 总耗时: 7.60s
-[2026-11-30 07:41:36] ✅ 测速成功: https://测试.nxog.top/m/tv/xjj.php
-   速度: 46441.82KB/s | 数据量: 3116.6KB | 总耗时: 1.09s
-[2026-11-30 07:41:37] ✅ 测速成功: https://188sp.711888.xyz/188/video.php
-   速度: 155191.45KB/s | 数据量: 35735.2KB | 总耗时: 1.61s
-[2026-11-30 07:41:37] ✅ 测速成功: https://测试.nxog.top/m/tv/xjj.php?id=1&2
-   速度: 525.39KB/s | 数据量: 0.5KB | 总耗时: 2.10s
-[2026-11-30 07:41:37] ✅ 测速成功: https://测试.nxog.top/m/tv/xjj.php?id=2&3
-   速度: 23324.53KB/s | 数据量: 2475.7KB | 总耗时: 2.36s
-[2026-11-30 07:41:38] ✅ 测速成功: https://测试.nxog.top/m/tv/xjj.php?id=3&4
-   速度: 2149.41KB/s | 数据量: 3416.4KB | 总耗时: 3.01s
-[2026-11-30 07:41:39] ✅ 测速成功: http://x1x.bid:5146/rtp/239.3.1.29:8288
-   速度: 334.57KB/s | 数据量: 2048.0KB | 总耗时: 6.56s
-[2026-11-30 07:41:40] ✅ 测速成功: https://测试.nxog.top/m/tv/xjj.php?id=0
-   速度: 29794.05KB/s | 数据量: 71627.2KB | 总耗时: 5.05s
+[2026-11-30 13:33:40] ✅ 测速成功: http://115.57.90.137:85/tsfile/live/0110_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 417.97KB/s | 数据量: 0.4KB | 总耗时: 0.40s
+[2026-11-30 13:33:40] ✅ 测速成功: http://61.138.99.166:10080/hls/92/index.m3u8
+   速度: 229.49KB/s | 数据量: 0.2KB | 总耗时: 0.42s
+[2026-11-30 13:33:40] ✅ 测速成功: http://116.52.173.8:1234/738910838
+   速度: 642.58KB/s | 数据量: 0.6KB | 总耗时: 1.23s
+[2026-11-30 13:33:40] ✅ 测速成功: http://101.66.195.24:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=0&authid=0
+   速度: 2858.40KB/s | 数据量: 2.9KB | 总耗时: 0.48s
+[2026-11-30 13:33:40] ✅ 测速成功: http://stream.jinjiang.tv/1/sd/live.m3u8?zfud
+   速度: 316.41KB/s | 数据量: 0.3KB | 总耗时: 0.63s
+[2026-11-30 13:33:40] ✅ 测速成功: http://101.66.198.121:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=0&authid=0
+   速度: 2858.40KB/s | 数据量: 2.9KB | 总耗时: 0.56s
+[2026-11-30 13:33:41] ❌ 测速失败: http://110.72.84.47:808/hls/36/index.m3u8
+   错误: HTTPConnectionPool(host='110.72.84.47', port=808): Max retries exceeded with url: /hls/36/index.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='110.72.84.47', port=808) at 0x7bb37407fbf0>, 'Connection to 110.72.84.47 timed out. (connect timeout=3.05)')) | 域名: 110.72.84.47
+[2026-11-30 13:33:42] ✅ 测速成功: http://jy.bhzz.today:2026/YY1/WMHS.php?id=3e1c841a88936f25&t=1067366677706926791&line=2&token=xxx
+   速度: 2297.91KB/s | 数据量: 12288.0KB | 总耗时: 7.59s
+[2026-11-30 13:33:42] ✅ 测速成功: http://jy.bhzz.today:2026/YY1/WMHS.php?id=3e1c841a88936f25&t=743958446150567809&line=1&token=xxx
+   速度: 2296.80KB/s | 数据量: 12288.0KB | 总耗时: 7.60s
+[2026-11-30 13:33:42] ✅ 测速成功: https://测试.nxog.top/m/tv/xjj.php?id=2&3
+   速度: 8213.84KB/s | 数据量: 2404.8KB | 总耗时: 1.79s
+[2026-11-30 13:33:43] ✅ 测速成功: https://188sp.711888.xyz/188/video.php
+   速度: 32275.65KB/s | 数据量: 28219.5KB | 总耗时: 2.04s
+[2026-11-30 13:33:44] ✅ 测速成功: https://测试.nxog.top/m/tv/xjj.php?id=1&2
+   速度: 2439.45KB/s | 数据量: 4122.6KB | 总耗时: 3.41s
+[2026-11-30 13:33:44] ✅ 测速成功: https://测试.nxog.top/m/tv/xjj.php
+   速度: 3006.82KB/s | 数据量: 5843.9KB | 总耗时: 3.47s
+[2026-11-30 13:33:44] ✅ 测速成功: http://x1x.bid:5146/rtp/239.3.1.29:8288
+   速度: 328.14KB/s | 数据量: 2048.0KB | 总耗时: 6.71s
+[2026-11-30 13:33:47] ✅ 测速成功: https://测试.nxog.top/m/tv/xjj.php?id=3&4
+   速度: 683.53KB/s | 数据量: 3688.9KB | 总耗时: 6.99s
+[2026-11-30 13:33:49] ✅ 测速成功: https://测试.nxog.top/m/tv/xjj.php?id=0
+   速度: 3202.66KB/s | 数据量: 22528.0KB | 总耗时: 9.37s
