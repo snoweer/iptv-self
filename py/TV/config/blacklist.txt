@@ -452,3 +452,5 @@ lunbo.ottiptv.cc:443
 go.kdsvip.top:80
 206.187.210.30:80
 58.56.162.102:4466
+shangyan-livod-cdn.cmsrict.com:80
+114.241.110.52:85
