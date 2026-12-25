@@ -454,3 +454,5 @@ go.kdsvip.top:80
 58.56.162.102:4466
 shangyan-livod-cdn.cmsrict.com:80
 114.241.110.52:85
+plzysm.cn:5140
+124.64.217.222:8686
