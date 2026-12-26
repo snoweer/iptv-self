@@ -456,3 +456,5 @@ shangyan-livod-cdn.cmsrict.com:80
 114.241.110.52:85
 plzysm.cn:5140
 124.64.217.222:8686
+gd.109926.xyz:9901
+188sp.711888.xyz:443
