@@ -234,3 +234,5 @@ stream10.jlntv.cn
 play1-qk.nmtv.cn
 183.129.255.66
 222.179.42.129
+bobohome.ignorelist.com
+61.221.215.25
