@@ -236,3 +236,4 @@ play1-qk.nmtv.cn
 222.179.42.129
 bobohome.ignorelist.com
 61.221.215.25
+1.193.63.22
