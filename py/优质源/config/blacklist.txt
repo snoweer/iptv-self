@@ -241,3 +241,5 @@ bobohome.ignorelist.com
 play.cmptp.fjgdwl.com
 116.52.173.154
 36.24.127.152
+116.52.173.24
+118.193.115.2
